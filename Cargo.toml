@@ -1,0 +1,18 @@
+[package]
+name = "mail"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "RFC 5322 and MIME email parsing shaped like the mail gem: headers, encoded words, addresses, dates, multipart bodies, transfer encodings, charsets and attachments."
+repository = "https://github.com/Bindles/mail"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/mail"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+base64 = { version = "0.22" }
+thiserror = { version = "2" }
